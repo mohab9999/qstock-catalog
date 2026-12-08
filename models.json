@@ -1,0 +1,850 @@
+[
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A54",
+  "code": "SM-A546E",
+  "aliases": [
+   "A54",
+   "a 54"
+  ],
+  "year": "2023"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A55",
+  "code": "SM-A556E",
+  "aliases": [
+   "A55"
+  ],
+  "year": "2024"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A53",
+  "code": "SM-A536E",
+  "aliases": [
+   "A53"
+  ],
+  "year": "2022"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A34",
+  "code": "SM-A346E",
+  "aliases": [
+   "A34"
+  ],
+  "year": "2023"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A14",
+  "code": "SM-A145F",
+  "aliases": [
+   "A14"
+  ],
+  "year": "2023"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A24",
+  "code": "SM-A245F",
+  "aliases": [
+   "A24"
+  ],
+  "year": "2023"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A05s",
+  "code": "SM-A057F",
+  "aliases": [
+   "A05s"
+  ],
+  "year": "2023"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy S21",
+  "code": "SM-G991B",
+  "aliases": [
+   "S21"
+  ],
+  "year": "2021"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy Note 20",
+  "code": "SM-N980F",
+  "aliases": [
+   "Note20"
+  ],
+  "year": "2020"
+ },
+ {
+  "brand": "Apple",
+  "name": "iPhone XR",
+  "code": "A1984",
+  "aliases": [
+   "XR"
+  ],
+  "year": "2018"
+ },
+ {
+  "brand": "Apple",
+  "name": "iPhone 11",
+  "code": "A2221",
+  "aliases": [
+   "11"
+  ],
+  "year": "2019"
+ },
+ {
+  "brand": "Apple",
+  "name": "iPhone 11 Pro",
+  "code": "A2215",
+  "aliases": [
+   "11 pro"
+  ],
+  "year": "2019"
+ },
+ {
+  "brand": "Apple",
+  "name": "iPhone 12",
+  "code": "A2403",
+  "aliases": [
+   "12"
+  ],
+  "year": "2020"
+ },
+ {
+  "brand": "Apple",
+  "name": "iPhone 12 Pro Max",
+  "code": "A2412",
+  "aliases": [
+   "12 pro max"
+  ],
+  "year": "2020"
+ },
+ {
+  "brand": "Apple",
+  "name": "iPhone 13",
+  "code": "A2633",
+  "aliases": [
+   "13"
+  ],
+  "year": "2021"
+ },
+ {
+  "brand": "Apple",
+  "name": "iPhone 13 Pro",
+  "code": "A2638",
+  "aliases": [
+   "13 pro"
+  ],
+  "year": "2021"
+ },
+ {
+  "brand": "Apple",
+  "name": "iPhone 14",
+  "code": "A2882",
+  "aliases": [
+   "14"
+  ],
+  "year": "2022"
+ },
+ {
+  "brand": "Apple",
+  "name": "iPhone 15",
+  "code": "A3090",
+  "aliases": [
+   "15"
+  ],
+  "year": "2023"
+ },
+ {
+  "brand": "Infinix",
+  "name": "Hot 30",
+  "code": "X6511",
+  "aliases": [
+   "hot30"
+  ],
+  "year": "2023"
+ },
+ {
+  "brand": "Infinix",
+  "name": "Hot 30i",
+  "code": "X669D",
+  "aliases": [
+   "hot 30 i"
+  ],
+  "year": "2023"
+ },
+ {
+  "brand": "Infinix",
+  "name": "Smart 8",
+  "code": "X6525",
+  "aliases": [
+   "smart8"
+  ],
+  "year": "2024"
+ },
+ {
+  "brand": "Infinix",
+  "name": "Note 30",
+  "code": "X6833B",
+  "aliases": [
+   "note30"
+  ],
+  "year": "2023"
+ },
+ {
+  "brand": "Infinix",
+  "name": "Hot 40i",
+  "code": "X6528",
+  "aliases": [
+   "hot40i"
+  ],
+  "year": "2024"
+ },
+ {
+  "brand": "Infinix",
+  "name": "Zero 30",
+  "code": "X6731B",
+  "aliases": [
+   "zero30"
+  ],
+  "year": "2023"
+ },
+ {
+  "brand": "Oppo",
+  "name": "A57",
+  "code": "CPH2387",
+  "aliases": [
+   "a 57"
+  ],
+  "year": "2022"
+ },
+ {
+  "brand": "Oppo",
+  "name": "A78",
+  "code": "CPH2565",
+  "aliases": [
+   "a 78"
+  ],
+  "year": "2023"
+ },
+ {
+  "brand": "Oppo",
+  "name": "A17",
+  "code": "CPH2477",
+  "aliases": [
+   "a 17"
+  ],
+  "year": "2022"
+ },
+ {
+  "brand": "Oppo",
+  "name": "Reno 8T",
+  "code": "CPH2487",
+  "aliases": [
+   "reno8t"
+  ],
+  "year": "2023"
+ },
+ {
+  "brand": "Xiaomi",
+  "name": "Redmi Note 12",
+  "code": "22111317G",
+  "aliases": [
+   "note 12"
+  ],
+  "year": "2023"
+ },
+ {
+  "brand": "Xiaomi",
+  "name": "Redmi Note 11",
+  "code": "2201117TG",
+  "aliases": [
+   "note 11"
+  ],
+  "year": "2022"
+ },
+ {
+  "brand": "Xiaomi",
+  "name": "Redmi 10C",
+  "code": "220333QAG",
+  "aliases": [
+   "10c"
+  ],
+  "year": "2022"
+ },
+ {
+  "brand": "Xiaomi",
+  "name": "Redmi 12C",
+  "code": "22120RN86G",
+  "aliases": [
+   "12c"
+  ],
+  "year": "2023"
+ },
+ {
+  "brand": "Xiaomi",
+  "name": "Poco X5",
+  "code": "22111317PG",
+  "aliases": [
+   "poco x5"
+  ],
+  "year": "2023"
+ },
+ {
+  "brand": "Realme",
+  "name": "C55",
+  "code": "RMX3710",
+  "aliases": [
+   "c 55"
+  ],
+  "year": "2023"
+ },
+ {
+  "brand": "Realme",
+  "name": "C53",
+  "code": "RMX3760",
+  "aliases": [
+   "c 53"
+  ],
+  "year": "2023"
+ },
+ {
+  "brand": "Realme",
+  "name": "Note 50",
+  "code": "RMX3834",
+  "aliases": [
+   "note50"
+  ],
+  "year": "2024"
+ },
+ {
+  "brand": "Tecno",
+  "name": "Spark 10",
+  "code": "KI5",
+  "aliases": [
+   "spark10"
+  ],
+  "year": "2023"
+ },
+ {
+  "brand": "Tecno",
+  "name": "Camon 20",
+  "code": "CK6n",
+  "aliases": [
+   "camon20"
+  ],
+  "year": "2023"
+ },
+ {
+  "brand": "Huawei",
+  "name": "Nova 9",
+  "code": "NAM-LX9",
+  "aliases": [
+   "nova9"
+  ],
+  "year": "2021"
+ },
+ {
+  "brand": "Huawei",
+  "name": "Nova 11i",
+  "code": "GOA-LX9",
+  "aliases": [
+   "nova11i"
+  ],
+  "year": "2023"
+ },
+ {
+  "brand": "Vivo",
+  "name": "Y27",
+  "code": "V2244",
+  "aliases": [
+   "y 27"
+  ],
+  "year": "2023"
+ },
+ {
+  "brand": "Vivo",
+  "name": "Y17s",
+  "code": "V2310",
+  "aliases": [
+   "y17s"
+  ],
+  "year": "2023"
+ },
+ {
+  "brand": "Nokia",
+  "name": "G21",
+  "code": "TA-1418",
+  "aliases": [
+   "g 21"
+  ],
+  "year": "2022"
+ },
+ {
+  "brand": "Honor",
+  "name": "X7b",
+  "code": "ALI-NX1",
+  "aliases": [
+   "x7 b"
+  ],
+  "year": "2024"
+ },
+ {
+  "brand": "Honor",
+  "name": "X6a",
+  "code": "WDY-LX2",
+  "aliases": [
+   "x6a"
+  ],
+  "year": "2023"
+ },
+ {
+  "brand": "Motorola",
+  "name": "Moto G54",
+  "code": "XT2343",
+  "aliases": [
+   "g54"
+  ],
+  "year": "2023"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A15",
+  "code": "SM-A155F",
+  "aliases": [
+   "a15"
+  ],
+  "year": "2023"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A25",
+  "code": "SM-A256E",
+  "aliases": [
+   "a25"
+  ],
+  "year": "2023"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A13",
+  "code": "SM-A135F",
+  "aliases": [
+   "a13"
+  ],
+  "year": "2022"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A32",
+  "code": "SM-A325F",
+  "aliases": [
+   "a32"
+  ],
+  "year": "2021"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A52",
+  "code": "SM-A525F",
+  "aliases": [
+   "a52"
+  ],
+  "year": "2021"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A72",
+  "code": "SM-A725F",
+  "aliases": [
+   "a72"
+  ],
+  "year": "2021"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A04",
+  "code": "SM-A045F",
+  "aliases": [
+   "a04"
+  ],
+  "year": "2022"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A04s",
+  "code": "SM-A047F",
+  "aliases": [
+   "a04s"
+  ],
+  "year": "2022"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy A03",
+  "code": "SM-A035F",
+  "aliases": [
+   "a03"
+  ],
+  "year": "2021"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy S22",
+  "code": "SM-S901B",
+  "aliases": [
+   "s22"
+  ],
+  "year": "2022"
+ },
+ {
+  "brand": "Samsung",
+  "name": "Galaxy S23",
+  "code": "SM-S911B",
+  "aliases": [
+   "s23"
+  ],
+  "year": "2023"
+ },
+ {
+  "brand": "Apple",
+  "name": "iPhone 7",
+  "code": "A1778",
+  "aliases": [
+   "iphone7"
+  ],
+  "year": "2016"
+ },
+ {
+  "brand": "Apple",
+  "name": "iPhone 8",
+  "code": "A1905",
+  "aliases": [
+   "iphone8"
+  ],
+  "year": "2017"
+ },
+ {
+  "brand": "Apple",
+  "name": "iPhone X",
+  "code": "A1901",
+  "aliases": [
+   "iphonex"
+  ],
+  "year": "2017"
+ },
+ {
+  "brand": "Apple",
+  "name": "iPhone XS",
+  "code": "A2097",
+  "aliases": [
+   "iphonexs"
+  ],
+  "year": "2018"
+ },
+ {
+  "brand": "Apple",
+  "name": "iPhone XS Max",
+  "code": "A2101",
+  "aliases": [
+   "xs max"
+  ],
+  "year": "2018"
+ },
+ {
+  "brand": "Apple",
+  "name": "iPhone SE 2020",
+  "code": "A2296",
+  "aliases": [
+   "se 2020",
+   "se2"
+  ],
+  "year": "2020"
+ },
+ {
+  "brand": "Apple",
+  "name": "iPhone 13 Pro Max",
+  "code": "A2643",
+  "aliases": [
+   "13 pro max"
+  ],
+  "year": "2021"
+ },
+ {
+  "brand": "Infinix",
+  "name": "Smart 7",
+  "code": "X6515",
+  "aliases": [
+   "smart7"
+  ],
+  "year": "2022"
+ },
+ {
+  "brand": "Infinix",
+  "name": "Hot 12",
+  "code": "X6817",
+  "aliases": [
+   "hot12"
+  ],
+  "year": "2022"
+ },
+ {
+  "brand": "Oppo",
+  "name": "A16",
+  "code": "CPH2269",
+  "aliases": [
+   "a16"
+  ],
+  "year": "2021"
+ },
+ {
+  "brand": "Oppo",
+  "name": "A58",
+  "code": "CPH2577",
+  "aliases": [
+   "a58"
+  ],
+  "year": "2023"
+ },
+ {
+  "brand": "Oppo",
+  "name": "A38",
+  "code": "CPH2579",
+  "aliases": [
+   "a38"
+  ],
+  "year": "2023"
+ },
+ {
+  "brand": "Oppo",
+  "name": "A18",
+  "code": "CPH2591",
+  "aliases": [
+   "a18"
+  ],
+  "year": "2023"
+ },
+ {
+  "brand": "Oppo",
+  "name": "A15",
+  "code": "CPH2185",
+  "aliases": [
+   "a15"
+  ],
+  "year": "2020"
+ },
+ {
+  "brand": "Oppo",
+  "name": "Reno 8",
+  "code": "CPH2359",
+  "aliases": [
+   "reno8"
+  ],
+  "year": "2022"
+ },
+ {
+  "brand": "Xiaomi",
+  "name": "Redmi 13C",
+  "code": "23100RN82L",
+  "aliases": [
+   "redmi13c"
+  ],
+  "year": "2023"
+ },
+ {
+  "brand": "Xiaomi",
+  "name": "Redmi Note 10",
+  "code": "M2101K7AG",
+  "aliases": [
+   "note10"
+  ],
+  "year": "2021"
+ },
+ {
+  "brand": "Xiaomi",
+  "name": "Redmi 9A",
+  "code": "M2006C3LG",
+  "aliases": [
+   "redmi9a"
+  ],
+  "year": "2020"
+ },
+ {
+  "brand": "Xiaomi",
+  "name": "Redmi 9C",
+  "code": "M2006C3MG",
+  "aliases": [
+   "redmi9c"
+  ],
+  "year": "2020"
+ },
+ {
+  "brand": "Xiaomi",
+  "name": "Poco M5",
+  "code": "22071219CG",
+  "aliases": [
+   "pocom5"
+  ],
+  "year": "2022"
+ },
+ {
+  "brand": "Realme",
+  "name": "C35",
+  "code": "RMX3511",
+  "aliases": [
+   "c35"
+  ],
+  "year": "2022"
+ },
+ {
+  "brand": "Realme",
+  "name": "C33",
+  "code": "RMX3624",
+  "aliases": [
+   "c33"
+  ],
+  "year": "2022"
+ },
+ {
+  "brand": "Realme",
+  "name": "C25",
+  "code": "RMX3501",
+  "aliases": [
+   "c25"
+  ],
+  "year": "2021"
+ },
+ {
+  "brand": "Vivo",
+  "name": "Y21",
+  "code": "V2111",
+  "aliases": [
+   "y21"
+  ],
+  "year": "2021"
+ },
+ {
+  "brand": "Vivo",
+  "name": "Y22",
+  "code": "V2207",
+  "aliases": [
+   "y22"
+  ],
+  "year": "2022"
+ },
+ {
+  "brand": "Vivo",
+  "name": "Y36",
+  "code": "V2247",
+  "aliases": [
+   "y36"
+  ],
+  "year": "2023"
+ },
+ {
+  "brand": "Huawei",
+  "name": "Nova 9 SE",
+  "code": "JNY-LX1",
+  "aliases": [
+   "nova9se"
+  ],
+  "year": "2022"
+ },
+ {
+  "brand": "Huawei",
+  "name": "Nova 10",
+  "code": "NCO-LX1",
+  "aliases": [
+   "nova10"
+  ],
+  "year": "2022"
+ },
+ {
+  "brand": "Huawei",
+  "name": "Y9 Prime 2019",
+  "code": "STK-LX1",
+  "aliases": [
+   "y9 prime"
+  ],
+  "year": "2019"
+ },
+ {
+  "brand": "Huawei",
+  "name": "P30 Lite",
+  "code": "MAR-LX1M",
+  "aliases": [
+   "p30 lite"
+  ],
+  "year": "2019"
+ },
+ {
+  "brand": "Honor",
+  "name": "X8",
+  "code": "TFY-LX1",
+  "aliases": [
+   "x8"
+  ],
+  "year": "2021"
+ },
+ {
+  "brand": "Honor",
+  "name": "X9",
+  "code": "ANY-LX1",
+  "aliases": [
+   "x9"
+  ],
+  "year": "2022"
+ },
+ {
+  "brand": "Honor",
+  "name": "X6",
+  "code": "VNE-N41",
+  "aliases": [
+   "x6"
+  ],
+  "year": "2022"
+ },
+ {
+  "brand": "Nokia",
+  "name": "G20",
+  "code": "TA-1336",
+  "aliases": [
+   "g20"
+  ],
+  "year": "2021"
+ },
+ {
+  "brand": "Nokia",
+  "name": "C21",
+  "code": "TA-1352",
+  "aliases": [
+   "c21"
+  ],
+  "year": "2021"
+ },
+ {
+  "brand": "Motorola",
+  "name": "Moto G84",
+  "code": "XT2347",
+  "aliases": [
+   "g84"
+  ],
+  "year": "2023"
+ },
+ {
+  "brand": "Motorola",
+  "name": "Moto E13",
+  "code": "XT2345",
+  "aliases": [
+   "e13"
+  ],
+  "year": "2023"
+ }
+]
