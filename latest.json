@@ -1,15 +1,15 @@
 {
-  "version": "0.1.26",
-  "url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-0.1.26.asar",
-  "sha256": "ccd7b1800563655c860d485d925c167927d385747210a46519e989aba609143a",
-  "size": 3744350,
-  "updater_url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-updater-0.1.26.exe",
-  "updater_sha256": "1d41b0d468b0b9fe470f28bda1667d20c714cb1b94bb9f4e13b8cf6daeefd2af",
-  "updater_size": 3998208,
+  "version": "0.1.27",
+  "url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-0.1.27.asar",
+  "sha256": "243ad049bd397c7898387f7df5b1e84d0287a1368ff4c5b69b836f40b6f7fbb3",
+  "size": 3745891,
+  "updater_url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-updater-0.1.27.exe",
+  "updater_sha256": "5c0ba1c544bcc9dfb06de6cfcf8862208e3d9c5140b310e33cb189c4c2517b77",
+  "updater_size": 3998720,
   "notes": [
-    "البرنامج بقى بيفتح نسخة واحدة بس — لو مفتوح في الخلفية بيقولك بدل رسالة البورت.",
-    "التحديث بملف محدّث لوحده بيقفل كل النسخ المفتوحة، يستبدل، ويفتح نسخة واحدة.",
-    "لو الاستبدال فشل بيرجّع النسخة القديمة قبل ما يفتح.",
-    "شكل الـ PDF زي ما اخترته، وبياناتك مش بتتمس."
+    "اسم القطعة بقى بيتسجل بترتيب واحد: النوع الأول بعدين الموديل — «A16 شاشة» بتتسجل «شاشة A16».",
+    "سطر «هيتسجل كده» بيوريك الشكل النهائي قبل ما تضيف.",
+    "فلاتة باور وفلاتة ربط بيتعاملوا كنوع واحد مش كلمتين.",
+    "الأصناف القديمة زي ما هي، والترتيب بيتظبط للأصناف الجديدة بس."
   ]
 }
