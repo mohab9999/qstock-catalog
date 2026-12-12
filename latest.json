@@ -1,11 +1,15 @@
 {
-  "version": "0.1.23",
-  "url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-0.1.23.asar",
-  "sha256": "2d590e1de29d0123a28bfe2033555d44743dc107f0a317b57c2375cce701f5a5",
-  "size": 3739320,
+  "version": "0.1.25",
+  "url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-0.1.25.asar",
+  "sha256": "fdc0ea1a1bd8d7c5bf30efaac5bb1e514e81511a0ed9cc93e73d512e51fe8ac5",
+  "size": 3742346,
+  "updater_url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-updater-0.1.25.exe",
+  "updater_sha256": "6b7cfdada7724aafadf35500bda267a323d9f10fe0b03a45d075cd4037a7062f",
+  "updater_size": 3996160,
   "notes": [
-    "البرنامج بقى مابيجرّبش يحدّث نفسه أكتر من مرة على نفس النسخة — لو التحديث ماشتغلش بيقولك ويستنى منك.",
-    "زرار «بعدين» بيوقف التحديث التلقائي لحد ما تقفل البرنامج وتفتحه.",
-    "لو مجلد البرنامج مش مسموح بالتعديل، البرنامج بيقولك على طول بدل ما يقفل ويفتح على الفاضي."
+    "التحديث بقى بملف محدّث لوحده، وبيقفل البرنامج ويستبدل الملفات ويفتحه تاني لوحده.",
+    "لو حصلت أي مشكلة في الاستبدال، بيرجّع النسخة القديمة قبل ما يفتح البرنامج.",
+    "مش بيجرّب يحدّث نفسه أكتر من مرة على نفس النسخة.",
+    "شكل الـ PDF زي ما اخترته، ومفيش أي تغيير في بياناتك."
   ]
 }
