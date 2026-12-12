@@ -1,15 +1,15 @@
 {
-  "version": "0.1.28",
-  "url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-0.1.28.asar",
-  "sha256": "3c3ef64ef59699e9e83e5b7e9316b476437a7f4602aa3693e9f0e8b439a201ab",
-  "size": 3757747,
-  "updater_url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-updater-0.1.28.exe",
-  "updater_sha256": "f92a6bc2ecde9472a343bacb04f5bf5491be3e76814ae009a0846d5fe80bf75f",
-  "updater_size": 4002304,
+  "version": "0.1.29",
+  "url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-0.1.29.asar",
+  "sha256": "ef78a4c0c3ea54dc19238a469470fae9403367e5c7095732cc6974af188ce9e0",
+  "size": 3746388,
+  "updater_url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-updater-0.1.29.exe",
+  "updater_sha256": "33fab54b2f9d371eb95cc278d62fd402bb02a870a7c43c127cf089b6f489667a",
+  "updater_size": 3998720,
   "notes": [
-    "النوع المركب بيلتزم: «iPhone 14 شحن فلاتة» بقت «فلاتة شحن iPhone 14»، وفلاتة باور وربط كمان.",
-    "لو الاسم مفيهوش نوع، بيتحط نوع القسم: في الشاشات «X662 OR NEW» بقت «شاشة X662 OR NEW».",
-    "الماركة المكررة بتتشال: «شاشة اوبو A15 OPPO +500» بقت «شاشة اوبو A15 +500».",
-    "الأصناف القديمة اتظبطت تاني بالترتيب الجديد، بنسخة احتياطية من البيانات وبدون تغيير أي كمية أو تاريخ."
+    "الاسم بيتسجل زي ما كتبته بالظبط — مفيش أي ترتيب أو تغيير من البرنامج.",
+    "سطر «هيتسجل كده» بيوريك نفس النص اللي هيتسجل، من غير أي تعديل.",
+    "مفيش أي تعديل تلقائي على الأصناف القديمة، ومفيش نقل تلقائي بين الأقسام.",
+    "البرنامج بيفتح نسخة واحدة، ولو التحديث ماشتغلش بيقولك ويستنى منك."
   ]
 }
