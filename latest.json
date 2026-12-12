@@ -1,8 +1,8 @@
 {
-  "version": "0.1.21",
-  "url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-0.1.21.asar",
-  "sha256": "dbd58212e45899997762142ed7f6dbc408bb923b3fad7a464c1dd8ef34d6d129",
-  "size": 3731993,
+  "version": "0.1.22",
+  "url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-0.1.22.asar",
+  "sha256": "35feb84c25d69341e5ad588e75cd979aa7ff260873c12005f07fc763b15ec32f",
+  "size": 3733378,
   "notes": [
     "شكل الـ PDF اتغيّر: كل نوع في صندوق لوحده بعنوانه وعدد أصنافه.",
     "القطعة والموديل بقوا في سطر واحد، وعمود التاريخ اتشال خالص.",
