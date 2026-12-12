@@ -1,15 +1,15 @@
 {
-  "version": "0.1.29",
-  "url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-0.1.29.asar",
-  "sha256": "ef78a4c0c3ea54dc19238a469470fae9403367e5c7095732cc6974af188ce9e0",
-  "size": 3746388,
-  "updater_url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-updater-0.1.29.exe",
-  "updater_sha256": "33fab54b2f9d371eb95cc278d62fd402bb02a870a7c43c127cf089b6f489667a",
-  "updater_size": 3998720,
+  "version": "0.1.30",
+  "url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-0.1.30.asar",
+  "sha256": "6d05241be514fa9e0a541886e7b44c5ae8a484a59a745cf00d3d1cfe5725a484",
+  "size": 3751147,
+  "updater_url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-updater-0.1.30.exe",
+  "updater_sha256": "0e2f474a148b4b7ec11b6d04ff77c8eeac58bb4da1ffcb61834d9331879953be",
+  "updater_size": 4000256,
   "notes": [
-    "الاسم بيتسجل زي ما كتبته بالظبط — مفيش أي ترتيب أو تغيير من البرنامج.",
-    "سطر «هيتسجل كده» بيوريك نفس النص اللي هيتسجل، من غير أي تعديل.",
-    "مفيش أي تعديل تلقائي على الأصناف القديمة، ومفيش نقل تلقائي بين الأقسام.",
-    "البرنامج بيفتح نسخة واحدة، ولو التحديث ماشتغلش بيقولك ويستنى منك."
+    "الاسم بيتسجل بترتيب صح: النوع الأول (وفلاتة شحن وباور وربط مع بعض)، بعدين الماركة، بعدين الموديل زي ما كتبته.",
+    "«5s شاش اوبو» بقت «شاشة اوبو 5s» — والنوع الغلط زي «شاش» بيتقري صح.",
+    "الماركة المكررة بتتشال: «شاشة اوبو A15 OPPO +500» بقت «شاشة اوبو A15 +500».",
+    "مفيش أي تعديل على الأصناف القديمة ومفيش نقل تلقائي بين الأقسام."
   ]
 }
