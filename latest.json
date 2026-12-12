@@ -1,15 +1,15 @@
 {
-  "version": "0.1.27",
-  "url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-0.1.27.asar",
-  "sha256": "243ad049bd397c7898387f7df5b1e84d0287a1368ff4c5b69b836f40b6f7fbb3",
+  "version": "0.1.26",
+  "url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-0.1.26.asar",
+  "sha256": "c6ef9d729f51804e8206d1c9fdcd97be7d5406d03f40273cc54efb5bcef404f4",
   "size": 3745891,
-  "updater_url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-updater-0.1.27.exe",
-  "updater_sha256": "5c0ba1c544bcc9dfb06de6cfcf8862208e3d9c5140b310e33cb189c4c2517b77",
+  "updater_url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-updater-0.1.26.exe",
+  "updater_sha256": "228da379e2057ccdf36277d746ef412036b1bf03eaf7b1289c21ab4d07553306",
   "updater_size": 3998720,
   "notes": [
-    "اسم القطعة بقى بيتسجل بترتيب واحد: النوع الأول بعدين الموديل — «A16 شاشة» بتتسجل «شاشة A16».",
+    "اسم القطعة بقى بترتيب واحد: النوع الأول بعدين الموديل — «A16 شاشة» بتتسجل «شاشة A16».",
     "سطر «هيتسجل كده» بيوريك الشكل النهائي قبل ما تضيف.",
     "فلاتة باور وفلاتة ربط بيتعاملوا كنوع واحد مش كلمتين.",
-    "الأصناف القديمة زي ما هي، والترتيب بيتظبط للأصناف الجديدة بس."
+    "البرنامج بيفتح نسخة واحدة، والتحديث بمحدّث لوحده بيرجّع النسخة القديمة لو الاستبدال فشل."
   ]
 }
