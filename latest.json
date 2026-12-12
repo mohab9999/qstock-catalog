@@ -1,14 +1,15 @@
 {
-  "version": "0.1.32",
-  "url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-0.1.32.asar",
-  "sha256": "c508b90d163a05de6015d7363531f2002e9e46892e6560c5d8bd1059e5849e9d",
-  "size": 3869898,
-  "updater_url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-updater-0.1.32.exe",
-  "updater_sha256": "1b07dd7ac80bac9eb49c45ae307f058133c56d1b0cba4cee8695b14a36aa3754",
-  "updater_size": 4117504,
+  "version": "0.1.33",
+  "url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-0.1.33.asar",
+  "sha256": "87ed6e19af373aa0ded360e2e4c0cb1cada71ce52c31cd96fa209da0b8d407fc",
+  "size": 3870968,
+  "updater_url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-updater-0.1.33.exe",
+  "updater_sha256": "270d24aa2e79913480ce1ccfb2c382ebce50fe635f667a6b7e088f850024f0ca",
+  "updater_size": 4118016,
   "notes": [
-    "أيقونة البرنامج في شريط المهام بقت حمرا (المقاسات الصغيرة 16 و24 و32 و48).",
-    "أيقونة الفولدر والاختصار الكبيرة (64 و128 و256) فضلت زي ما هي بالظبط.",
-    "مفيش أي تغيير تاني في النسخة دي: نفس شاشات وقواعد 0.1.31 بالحرف."
+    "الأجهزة الفرعية بقى عندها نفس قسم التحديث زي الجهاز الرئيسي: كارت «شوف في تحديث» والحالة، شريط برتقالي، ونافذة «إيه الجديد؟» و«حدّث دلوقتي».",
+    "اتشال شريط «اقفل وحدّث» من الأجهزة الفرعية خالص.",
+    "الجهاز الرئيسي بقى بيوزّع ملف التحديث على الفرعية، فالجهاز الفرعي بيكمّل تحديثه من غير إنترنت.",
+    "مفيش أي تغيير تاني في شاشات البرنامج أو بياناتك."
   ]
 }
