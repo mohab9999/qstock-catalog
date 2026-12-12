@@ -1,15 +1,15 @@
 {
-  "version": "0.1.25",
-  "url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-0.1.25.asar",
-  "sha256": "fdc0ea1a1bd8d7c5bf30efaac5bb1e514e81511a0ed9cc93e73d512e51fe8ac5",
-  "size": 3742346,
-  "updater_url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-updater-0.1.25.exe",
-  "updater_sha256": "a512c83995a447bc05b1c09fddf44efec37c4ac822a7b29dee7ee3bfa7980f70",
-  "updater_size": 3996160,
+  "version": "0.1.26",
+  "url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-0.1.26.asar",
+  "sha256": "ccd7b1800563655c860d485d925c167927d385747210a46519e989aba609143a",
+  "size": 3744350,
+  "updater_url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-updater-0.1.26.exe",
+  "updater_sha256": "1d41b0d468b0b9fe470f28bda1667d20c714cb1b94bb9f4e13b8cf6daeefd2af",
+  "updater_size": 3998208,
   "notes": [
-    "التحديث بقى بملف محدّث لوحده، وبيقفل البرنامج ويستبدل الملفات ويفتحه تاني لوحده.",
-    "لو حصلت أي مشكلة في الاستبدال، بيرجّع النسخة القديمة قبل ما يفتح البرنامج.",
-    "مش بيجرّب يحدّث نفسه أكتر من مرة على نفس النسخة.",
-    "شكل الـ PDF زي ما اخترته، ومفيش أي تغيير في بياناتك."
+    "البرنامج بقى بيفتح نسخة واحدة بس — لو مفتوح في الخلفية بيقولك بدل رسالة البورت.",
+    "التحديث بملف محدّث لوحده بيقفل كل النسخ المفتوحة، يستبدل، ويفتح نسخة واحدة.",
+    "لو الاستبدال فشل بيرجّع النسخة القديمة قبل ما يفتح.",
+    "شكل الـ PDF زي ما اخترته، وبياناتك مش بتتمس."
   ]
 }
