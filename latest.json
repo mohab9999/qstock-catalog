@@ -1,15 +1,15 @@
 {
-  "version": "0.1.26",
-  "url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-0.1.26.asar",
-  "sha256": "c6ef9d729f51804e8206d1c9fdcd97be7d5406d03f40273cc54efb5bcef404f4",
-  "size": 3745891,
-  "updater_url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-updater-0.1.26.exe",
-  "updater_sha256": "228da379e2057ccdf36277d746ef412036b1bf03eaf7b1289c21ab4d07553306",
-  "updater_size": 3998720,
+  "version": "0.1.27",
+  "url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-0.1.27.asar",
+  "sha256": "6b213478cbf2e9df87bd138db70090b087ab5f4cf61ce6468bb7a8f1acbbdf79",
+  "size": 3747808,
+  "updater_url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-updater-0.1.27.exe",
+  "updater_sha256": "66d666ca10c8152f7f2237e48361d970e274c05a4bdb77e617aceadfe6ffe833",
+  "updater_size": 3999232,
   "notes": [
-    "اسم القطعة بقى بترتيب واحد: النوع الأول بعدين الموديل — «A16 شاشة» بتتسجل «شاشة A16».",
-    "سطر «هيتسجل كده» بيوريك الشكل النهائي قبل ما تضيف.",
-    "فلاتة باور وفلاتة ربط بيتعاملوا كنوع واحد مش كلمتين.",
-    "البرنامج بيفتح نسخة واحدة، والتحديث بمحدّث لوحده بيرجّع النسخة القديمة لو الاستبدال فشل."
+    "ترتيب الاسم بقى: النوع، بعدين الماركة، بعدين الباقي — «شاشة Y7 2019 +400 هواوي» بتتسجل «شاشة هواوي Y7 2019 +400».",
+    "الماركات بالعربي والإنجليزي (هواوي/Huawei، سامسونج/Samsung، اوبو، شاومي، ريدمي، ريلمي، انفينكس، ايفون، ابل، هونر، نوكيا، تكنو، فلاتر، لينوفو، موتورولا، جوجل، itel).",
+    "سطر «هيتسجل كده» بيوريك الشكل النهائي قبل ما تضيف، والأصناف القديمة زي ما هي.",
+    "البرنامج بيفتح نسخة واحدة، ولو التحديث ماشتغلش بيقولك ويستنى منك بدل ما يفضل يقفل ويفتح."
   ]
 }
