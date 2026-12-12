@@ -1,12 +1,12 @@
 {
-  "version": "0.1.20",
-  "url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-0.1.20.asar",
-  "sha256": "5a3e4907feb318d9ef56a9a49cad017d047a7a230c6fddf54298cdad0a8f965d",
-  "size": 3731576,
+  "version": "0.1.21",
+  "url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-0.1.21.asar",
+  "sha256": "dbd58212e45899997762142ed7f6dbc408bb923b3fad7a464c1dd8ef34d6d129",
+  "size": 3731993,
   "notes": [
     "شكل الـ PDF اتغيّر: كل نوع في صندوق لوحده بعنوانه وعدد أصنافه.",
     "القطعة والموديل بقوا في سطر واحد، وعمود التاريخ اتشال خالص.",
     "الكمية بقت في مربع صغير واضح جنب كل صنف.",
-    "الطباعة بقت أنضف على الورق وبنفس الألوان الخفيفة في الفاتح والليلي."
+    "لو التحديث ماشتغلش، البرنامج بيقولك بعد ما يفتح بدل ما يفضل ساكت على النسخة القديمة."
   ]
 }
