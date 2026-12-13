@@ -1,15 +1,14 @@
 {
-  "version": "0.1.33",
-  "url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-0.1.33.asar",
-  "sha256": "87ed6e19af373aa0ded360e2e4c0cb1cada71ce52c31cd96fa209da0b8d407fc",
-  "size": 3870968,
-  "updater_url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-updater-0.1.33.exe",
-  "updater_sha256": "270d24aa2e79913480ce1ccfb2c382ebce50fe635f667a6b7e088f850024f0ca",
-  "updater_size": 4118016,
+  "version": "0.1.34",
+  "url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-0.1.34.asar",
+  "sha256": "844620ace310b1c2c541a05025c85d721d64e647c708dd644c828432baaf3a00",
+  "size": 3872784,
+  "updater_url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-updater-0.1.34.exe",
+  "updater_sha256": "61e9cc04e96245977e5c726a35f837f2bc8820faeed60e6593e296f68a7cfedb",
+  "updater_size": 4118528,
   "notes": [
-    "الأجهزة الفرعية بقى عندها نفس قسم التحديث زي الجهاز الرئيسي: كارت «شوف في تحديث» والحالة، شريط برتقالي، ونافذة «إيه الجديد؟» و«حدّث دلوقتي».",
-    "اتشال شريط «اقفل وحدّث» من الأجهزة الفرعية خالص.",
-    "الجهاز الرئيسي بقى بيوزّع ملف التحديث على الفرعية، فالجهاز الفرعي بيكمّل تحديثه من غير إنترنت.",
-    "مفيش أي تغيير تاني في شاشات البرنامج أو بياناتك."
+    "إصلاح تحديث الجهاز الفرعي: الرئيسي بينزّل ملف التحديث ويحفظه أول مرة لوحده، وبعد كده بيبعته للفرعي.",
+    "يعني الفرعي بيكمّل تحديثه من غير إنترنت، ونفس الشكل اللي وافقت عليه بالظبط.",
+    "مفيش أي تغيير في شاشات البرنامج ولا في بياناتك."
   ]
 }
