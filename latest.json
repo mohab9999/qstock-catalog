@@ -1,14 +1,17 @@
 {
-  "version": "0.1.34",
-  "url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-0.1.34.asar",
-  "sha256": "844620ace310b1c2c541a05025c85d721d64e647c708dd644c828432baaf3a00",
-  "size": 3872784,
-  "updater_url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-updater-0.1.34.exe",
+  "version": "0.1.35",
+  "url": "https://cdn.jsdelivr.net/gh/mohab9999/qstock-catalog@main/qstock-0.1.35.asar",
+  "url_alt": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-0.1.35.asar",
+  "sha256": "886d44588edd40ff96ef96553165367c64d74f6c755c5252568a692add8ecafe",
+  "size": 3877907,
+  "updater_url": "https://cdn.jsdelivr.net/gh/mohab9999/qstock-catalog@main/qstock-updater-0.1.35.exe",
+  "updater_url_alt": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-updater-0.1.35.exe",
   "updater_sha256": "61e9cc04e96245977e5c726a35f837f2bc8820faeed60e6593e296f68a7cfedb",
   "updater_size": 4118528,
   "notes": [
-    "إصلاح تحديث الجهاز الفرعي: الرئيسي بينزّل ملف التحديث ويحفظه أول مرة لوحده، وبعد كده بيبعته للفرعي.",
-    "يعني الفرعي بيكمّل تحديثه من غير إنترنت، ونفس الشكل اللي وافقت عليه بالظبط.",
-    "مفيش أي تغيير في شاشات البرنامج ولا في بياناتك."
+    "إصلاح التحديث نفسه: المشكلة كانت في البرنامج مش في النت، والتحديث بقى بيكمّل ويقفل ويفتح لوحده.",
+    "لو التحميل وقف في النص، البرنامج بيجرّب تاني لوحده، ولو فشل بيقولك بالعربي إن النت وقف بدل ما يعلّق.",
+    "التحميل بقى من سيرفر أسرع (jsDelivr) ولو مش متاح بيرجع لسيرفر جيت هاب.",
+    "مفيش أي تغيير في الشاشات ولا في بياناتك."
   ]
 }
