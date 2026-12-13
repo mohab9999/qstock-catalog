@@ -4,8 +4,8 @@
   "url_alt": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-0.1.35.asar",
   "sha256": "886d44588edd40ff96ef96553165367c64d74f6c755c5252568a692add8ecafe",
   "size": 3877907,
-  "updater_url": "https://cdn.jsdelivr.net/gh/mohab9999/qstock-catalog@main/qstock-updater-0.1.35.exe",
-  "updater_url_alt": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-updater-0.1.35.exe",
+  "updater_url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-updater-0.1.35.exe",
+  "updater_url_alt": "https://cdn.jsdelivr.net/gh/mohab9999/qstock-catalog@main/qstock-updater-0.1.35.exe",
   "updater_sha256": "d12efec632b0e6dd8d4231707ef66d4a0cc971bf3a9dbd69b658eff17b9af021",
   "updater_size": 4120576,
   "notes": [
