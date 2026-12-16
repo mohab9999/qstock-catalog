@@ -1,17 +1,18 @@
 {
-  "version": "0.1.36",
-  "url": "https://cdn.jsdelivr.net/gh/mohab9999/qstock-catalog@main/qstock-0.1.36.asar",
-  "url_alt": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-0.1.36.asar",
-  "sha256": "5b78fb3ed38ae2875db99c68b999618c31e9f25e5feafb1ed00f1beb05fb6d82",
-  "size": 3890939,
-  "updater_url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-updater-0.1.36.exe",
-  "updater_url_alt": "https://cdn.jsdelivr.net/gh/mohab9999/qstock-catalog@main/qstock-updater-0.1.36.exe",
+  "version": "0.1.37",
+  "url": "https://cdn.jsdelivr.net/gh/mohab9999/qstock-catalog@main/qstock-0.1.37.asar",
+  "url_alt": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-0.1.37.asar",
+  "sha256": "b006917ee9c1f0efb9dfe8dd2fe680b24026cc99cb7bba76f1d3360eca050d50",
+  "size": 4862280,
+  "updater_url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-updater-0.1.37.exe",
+  "updater_url_alt": "https://cdn.jsdelivr.net/gh/mohab9999/qstock-catalog@main/qstock-updater-0.1.37.exe",
   "updater_sha256": "e38f2cce6d4a1cb628aec3e30c51ac9eef7bce4025e7264975a0034c44220f6a",
   "updater_size": 4121600,
   "notes": [
-    "الأسماء بقت كلها على ترتيب واحد: نوع القطعة الأول، وبعده الماركة، والباقي زي ما كتبته بالظبط.",
-    "أي اسم قديم كان متسجل بمقلوب اتظبط لوحده أول ما البرنامج يفتح، ومعاه نسخة احتياطية من البيانات.",
-    "خانة الإضافة: Enter لوحده بياخد اللي كتبته وينط على الكمية، والاقتراح بيتاختار بالسهم بس.",
-    "مفيش أي تغيير في الأقسام ولا الكميات ولا أي بيانات تانية."
+    "استيراد النواقص من ملف واحد: PDF أو إكسيل أو CSV، والأسماء العربية بتتقرا صح.",
+    "هو بيكتب الكمية جنب اللي محتاجه بس، والزرار بقى «إضافة للنواقص». اللي من غير كمية ما ينزلش في البرنامج ولا يتطبع.",
+    "الأصناف اللي كميتها صفر في الملف بتظهر في شاشة الاستيراد بكمية فاضية، ولو كتب جنبها رقم تدخل النواقص.",
+    "Enter في خانة الكمية بينزل على الصف اللي بعده، في الاستيراد وفي قائمة النواقص.",
+    "مفيش كود ولا موديل في أي شاشة ولا في الورقة المطبوعة: اسم القطعة والكمية بس."
   ]
 }
