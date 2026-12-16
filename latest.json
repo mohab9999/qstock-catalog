@@ -2,17 +2,17 @@
   "version": "0.1.38",
   "url": "https://cdn.jsdelivr.net/gh/mohab9999/qstock-catalog@main/qstock-0.1.38.asar",
   "url_alt": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-0.1.38.asar",
-  "sha256": "c90f98370c21036438b5e644d35ed831d55d7c8122b5c51e91a2cfa80a03e0d9",
-  "size": 4872664,
+  "sha256": "79bb528c26852d497d1f4b52c16584c0c4c60c121d1abfa936e538214c3b6a2d",
+  "size": 4879765,
   "updater_url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-updater-0.1.38.exe",
   "updater_url_alt": "https://cdn.jsdelivr.net/gh/mohab9999/qstock-catalog@main/qstock-updater-0.1.38.exe",
-  "updater_sha256": "4d54118c1c755cd3a142c573a0b7e26ffac40b7553ffd2cae2952e5ce7de3a1d",
-  "updater_size": 4473856,
+  "updater_sha256": "d0706087faa58b86fca858958db2d67ead4abd16d6a681596fde92100278e52b",
+  "updater_size": 4477440,
   "notes": [
-    "قسم جديد في الإعدادات: «الملفات المستوردة» — كل ملف بتستورده بيتحفظ بملفه الأصلي مع تاريخه وعدد الأصناف اللي دخلت منه.",
-    "من القسم ده تقدر تفتح الملف أو تنزّل نسخة منه على أي جهاز، وتستورده هناك من غير ما تدوّر على الملف القديم.",
+    "قايمة جديدة في الجنب اسمها «الملفات» فوق الإعدادات: تحط فيها أي ملف نواقص وتستورده وقت ما تحب.",
+    "الملف بيفضل محفوظ جوه البرنامج بعد القفل والفتح، ومن القايمة تفتحه، تنزّل نسخة منه، أو تستورده على طول.",
     "الأصناف اللي كميتها صفر في الملف بتظهر في شاشة الاستيراد بكمية فاضية، واللي ما تكتبش جنبه كمية ما ينزلش في النواقص.",
     "زرار «إضافة للنواقص»، وEnter بينزل على خانة الكمية في الصف اللي بعده.",
-    "مفيش كود ولا موديل في أي شاشة ولا في الورقة المطبوعة: اسم القطعة والكمية بس."
+    "لو التحديث حصل مشكلة، البرنامج بقى بيكتب ملف qstock-update.log جنبه يقول السبب بالظبط."
   ]
 }
