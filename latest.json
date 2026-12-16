@@ -6,8 +6,8 @@
   "size": 4862280,
   "updater_url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-updater-0.1.37.exe",
   "updater_url_alt": "https://cdn.jsdelivr.net/gh/mohab9999/qstock-catalog@main/qstock-updater-0.1.37.exe",
-  "updater_sha256": "e38f2cce6d4a1cb628aec3e30c51ac9eef7bce4025e7264975a0034c44220f6a",
-  "updater_size": 4121600,
+  "updater_sha256": "6da20e3c6c2e2cf751474871d91ff0a842a24611acb41125b299f1fc93167866",
+  "updater_size": 4471296,
   "notes": [
     "استيراد النواقص من ملف واحد: PDF أو إكسيل أو CSV، والأسماء العربية بتتقرا صح.",
     "هو بيكتب الكمية جنب اللي محتاجه بس، والزرار بقى «إضافة للنواقص». اللي من غير كمية ما ينزلش في البرنامج ولا يتطبع.",
