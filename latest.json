@@ -1,7 +1,7 @@
 {
   "version": "0.1.38",
-  "url": "https://cdn.jsdelivr.net/gh/mohab9999/qstock-catalog@main/qstock-0.1.38.asar",
-  "url_alt": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-0.1.38.asar",
+  "url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-0.1.38.asar",
+  "url_alt": "https://cdn.jsdelivr.net/gh/mohab9999/qstock-catalog@main/qstock-0.1.38.asar",
   "sha256": "e1a8bd04a3ac4c923cb662fc9fc246ad1690931e4d10b275422cce20526b4540",
   "size": 4880011,
   "updater_url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-updater-0.1.38.exe",
