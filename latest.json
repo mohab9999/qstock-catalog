@@ -1,16 +1,18 @@
 {
-  "version": "0.1.45",
-  "url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-0.1.45.asar",
-  "url_alt": "https://cdn.jsdelivr.net/gh/mohab9999/qstock-catalog@main/qstock-0.1.45.asar",
-  "sha256": "846fdc8331aaee914616323e4a5126d9848d5c09e526c2851aa23cefe3035094",
-  "size": 4944167,
-  "updater_url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-updater-0.1.45.exe",
-  "updater_url_alt": "https://cdn.jsdelivr.net/gh/mohab9999/qstock-catalog@main/qstock-updater-0.1.45.exe",
-  "updater_sha256": "2337930472117bf9c730c229d6710867e768bc80da1caf24e1bbb89d0f98a549",
-  "updater_size": 4488192,
+  "version": "0.1.46",
+  "url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-0.1.46.asar",
+  "url_alt": "https://cdn.jsdelivr.net/gh/mohab9999/qstock-catalog@main/qstock-0.1.46.asar",
+  "sha256": "5436dc27998bc585607c6a0d4b7fa47946ab757a42a07256c4ea351076412cf8",
+  "size": 4948846,
+  "updater_url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-updater-0.1.46.exe",
+  "updater_url_alt": "",
+  "updater_sha256": "16109761bcb9dfa3c0ba8afff1e3c38196e1d172661171ef93f7db31173bc578",
+  "updater_size": 4476416,
   "notes": [
-    "كليك على أي صنف في شاشة النواقص بقى يحدده أو يشيل التحديد — مش لازم الصندوق الصغير بالظبط. الكليك على خانة الكمية أو على «اتجاب» بيفضل شغال زي ما هو، والكليك يمين زي ما هو.",
-    "Shift+كليك لسه بيحدد مدى، و«حدد الكل» بيحدد اللي ظاهر بعد البحث والفلتر بس، وشريط «N صنف متحد» فيه «شيل التحديد».",
-    "مفيش أي تغيير تاني في السلوك: الطباعة لسه بتطبع اللي هو شايفه، والنقل لمورد/قسم والحذف بيشتغلوا على المتحدد كله."
+    "التحديث بقى بينزل من سيرفر Cloudflare بتاعنا بدل GitHub، لأن الشبكة عندك بتحجب raw.githubusercontent. جيت هب بقى بديل بس لو السيرفر الجديد ما ردّش.",
+    "المساعد اللي بيعمل التحديث بقى جوه النسخة نفسها (resources/updater) — مفيش تحميل ملف exe من النت، وويندوز مبقاش بيحجبه.",
+    "لو النسخة ما اتغيرتش بعد الريستارت، البرنامج بيقولك «التحديث ما كملش» ويوريك آخر سطور لوج التحديث مع زر «جرّب تاني» — بدل ما يفتح ساكت كأن مفيش حاجة.",
+    "التحميل بقى فيه مهلة: لو النت وقف ١٥ ثانية بيديك رسالة واضحة بدل شريط واقف على ٩٠٪.",
+    "شيلنا رابط jsDelivr بتاع المساعد لأنه كان بيرجع 403."
   ]
 }
