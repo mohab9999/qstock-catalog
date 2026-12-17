@@ -1,17 +1,16 @@
 {
-  "version": "0.1.44",
-  "url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-0.1.44.asar",
-  "url_alt": "https://cdn.jsdelivr.net/gh/mohab9999/qstock-catalog@main/qstock-0.1.44.asar",
-  "sha256": "9bb9e98c6f93665b3285a4ab937b779b6c86580de99920f40ca0c523e8d00080",
-  "size": 4944192,
-  "updater_url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-updater-0.1.44.exe",
-  "updater_url_alt": "https://cdn.jsdelivr.net/gh/mohab9999/qstock-catalog@main/qstock-updater-0.1.44.exe",
-  "updater_sha256": "41ff288838aef89aac5dee84385b38cbe80b903df834d573add007c4c45dad2b",
+  "version": "0.1.45",
+  "url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-0.1.45.asar",
+  "url_alt": "https://cdn.jsdelivr.net/gh/mohab9999/qstock-catalog@main/qstock-0.1.45.asar",
+  "sha256": "846fdc8331aaee914616323e4a5126d9848d5c09e526c2851aa23cefe3035094",
+  "size": 4944167,
+  "updater_url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-updater-0.1.45.exe",
+  "updater_url_alt": "https://cdn.jsdelivr.net/gh/mohab9999/qstock-catalog@main/qstock-updater-0.1.45.exe",
+  "updater_sha256": "2337930472117bf9c730c229d6710867e768bc80da1caf24e1bbb89d0f98a549",
   "updater_size": 4488192,
   "notes": [
-    "إصلاح الطباعة: ورقة النواقص بقت مطابقة للملف المعتمد مهما كان ثيم البرنامج فاتح أو غامق — الألوان كلها صريحة في ملف الطباعة (الأخضر #14532d والتظليل #eef4f0 والخطوط #c9d6cf) ومفيش أي لون بيتغير مع الثيم.",
-    "رأس الجدول شريط غامق واحد بتلات خلايا جواه (رقم الصنف / الصنف / الكمية)، وكل خلية بترسم خلفيتها وحدودها بنفسها فمستحيل تنفصل تاني.",
-    "كل صف بقى مفصول بخط رفيع واضح + تظليل متبادل: صف أبيض وصف أخضر فاتح جدًا، والتظليل على كل خلية في الصف مش على الصف بس، وبيبان في الطباعة الفعلية.",
-    "البطاقات الثلاثة والشريط العلوي وشريط إجمالي القسم كلهم بلون صريح مع print-color-adjust: exact."
+    "كليك على أي صنف في شاشة النواقص بقى يحدده أو يشيل التحديد — مش لازم الصندوق الصغير بالظبط. الكليك على خانة الكمية أو على «اتجاب» بيفضل شغال زي ما هو، والكليك يمين زي ما هو.",
+    "Shift+كليك لسه بيحدد مدى، و«حدد الكل» بيحدد اللي ظاهر بعد البحث والفلتر بس، وشريط «N صنف متحد» فيه «شيل التحديد».",
+    "مفيش أي تغيير تاني في السلوك: الطباعة لسه بتطبع اللي هو شايفه، والنقل لمورد/قسم والحذف بيشتغلوا على المتحدد كله."
   ]
 }
