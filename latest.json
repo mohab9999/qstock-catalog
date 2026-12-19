@@ -1,16 +1,16 @@
 {
-  "version": "0.1.47",
-  "url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-0.1.47.asar",
+  "version": "0.1.48",
+  "url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-0.1.48.asar",
   "url_alt": "",
-  "sha256": "d12caa72502fe4fbe32783835ad6b963053a92ae8490f5340a6413abe56452df",
-  "size": 4949037,
-  "updater_url": "https://raw.githubusercontent.com/mohab9999/qstock-catalog/main/qstock-updater-0.1.47.exe",
+  "sha256": "a71fd2cc73f27ba1aab280179ca5986deb78e0e003dd282f5d205a985dd97a16",
+  "size": 4952876,
+  "updater_url": "",
   "updater_url_alt": "",
-  "updater_sha256": "16109761bcb9dfa3c0ba8afff1e3c38196e1d172661171ef93f7db31173bc578",
-  "updater_size": 4476416,
+  "updater_sha256": "",
+  "updater_size": 0,
   "notes": [
-    "التحديث بقى بيتحمّل من سيرفر كلاودفلير بتاعنا، والعنوان ثابت في البرنامج نفسه - مش بيتأثر بأي إعداد قديم محفوظ.",
-    "المساعد بيعمل التحديث من جوه النسخة، ولو ما كملش بتطلع رسالة فيها آخر سطور اللوج وزر «جرّب تاني».",
-    "مهلة على التحميل: لو النت وقف ١٥ ثانية بتطلع رسالة واضحة بدل شريط واقف."
+    "التحديث بقى بيسكربت ويندوز بس — مفيش أي ملف exe في أي مسار تحديث، لا في الرئيسي ولا في الفرعي.",
+    "الفرعي بقى ياخد النسخة من الرئيسي على الشبكة ويستبدلها بنفسه، من غير تحميل مساعد ومن غير ما ويندوز يحجبه.",
+    "شاشة الاستيراد بقى فيها عمود «الكمية الحالية» من الملف — للعرض بس، مش بيتعدل ومش بيظهر في أي قايمة ولا في الطباعة."
   ]
 }
